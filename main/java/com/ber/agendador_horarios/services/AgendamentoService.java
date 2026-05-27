@@ -9,6 +9,7 @@ import com.ber.agendador_horarios.infrastructure.repository.AgendamentoRepositor
 
 import lombok.RequiredArgsConstructor;
 
+@RestController("/agendamentos")
 @Service
 @RequiredArgsConstructor
 
